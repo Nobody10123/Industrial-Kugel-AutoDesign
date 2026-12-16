@@ -1,0 +1,165 @@
+{
+  "N": 15,
+  "kernel": "gaussian",
+  "M": 40,
+  "rho": 1.0,
+  "objective_mode": "penalized",
+  "kernel_width_rad": 0.030769230769230767,
+  "score": 99.54968465584619,
+  "joint_nrmse": 0.004523523562235269,
+  "status": "ok",
+  "equation_cap_preserved": null,
+  "response_scales_si": [
+    2.0241036576114982e-05,
+    1.1387048337045395e-05,
+    0.4697456746200188
+  ],
+  "normalized_rmse": [
+    0.005420423299260996,
+    0.0006323779382834485,
+    0.005621912988858322
+  ],
+  "grid_points": {
+    "fit": 513,
+    "verification": 2049
+  },
+  "environment": {
+    "python": "3.11.0",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "threadpoolctl": "3.6.0"
+  },
+  "correction_range_um": [
+    -18.243809736534097,
+    15.514164262102598
+  ],
+  "model": {
+    "radius_m": 0.5,
+    "length_m": 0.3,
+    "clearance_m": 0.00029,
+    "phi_rad": 0.6,
+    "viscosity_Pa_s": 0.001,
+    "target_Fx_N": 0.0,
+    "target_Fz_N": 6356.423685916399,
+    "min_gap_fraction": 0.05,
+    "applied_torque_Nm": 0.0
+  },
+  "fit": {
+    "solver": "regularized_gauss_newton",
+    "objective_mode": "penalized",
+    "regularization": 1e-05,
+    "status": "gradient_converged",
+    "converged": true,
+    "initial_equation_loss": 0.0010602387520772276,
+    "final_equation_loss": 7.369735346417478e-09,
+    "equation_loss_cap": null,
+    "half_rkhs_norm_squared": 0.007562787097077164,
+    "regularization_loss": 7.562787097077165e-08,
+    "total_objective": 8.299760631718913e-08,
+    "rkhs_norm_um": 35.66596121974535,
+    "projected_gradient": 2.614271997129829e-10,
+    "certificate_error": null,
+    "iterations": 8,
+    "equation_evaluations": 10,
+    "elapsed_seconds": 0.013211700017563999,
+    "budget_seconds": 60.0,
+    "gtol": 1e-09,
+    "maxiter": 3000,
+    "blocks": [
+      {
+        "status": "gradient_converged",
+        "iterations": 8,
+        "projected_gradient": 2.614271997129829e-10
+      }
+    ],
+    "objective_history": [
+      {
+        "evaluations": 1,
+        "total_objective": 0.0010602387520772276,
+        "physics_loss": 0.0010602387520772276,
+        "half_rkhs_norm_squared": 0.0
+      },
+      {
+        "evaluations": 2,
+        "total_objective": 6.2104232336877185e-06,
+        "physics_loss": 6.131769256049692e-06,
+        "half_rkhs_norm_squared": 0.007865397763802701
+      },
+      {
+        "evaluations": 3,
+        "total_objective": 8.394885798582811e-08,
+        "physics_loss": 7.662738928006008e-09,
+        "half_rkhs_norm_squared": 0.007628611905782209
+      },
+      {
+        "evaluations": 4,
+        "total_objective": 8.31371790738013e-08,
+        "physics_loss": 7.459948409815819e-09,
+        "half_rkhs_norm_squared": 0.007567723066398548
+      },
+      {
+        "evaluations": 5,
+        "total_objective": 8.301597282329612e-08,
+        "physics_loss": 7.379025397782431e-09,
+        "half_rkhs_norm_squared": 0.007563694742551368
+      },
+      {
+        "evaluations": 6,
+        "total_objective": 8.300007880121186e-08,
+        "physics_loss": 7.3726377372690795e-09,
+        "half_rkhs_norm_squared": 0.007562744106394278
+      },
+      {
+        "evaluations": 7,
+        "total_objective": 8.299790571720721e-08,
+        "physics_loss": 7.370250794524751e-09,
+        "half_rkhs_norm_squared": 0.007562765492268245
+      },
+      {
+        "evaluations": 8,
+        "total_objective": 8.299762187733134e-08,
+        "physics_loss": 7.3699254900871265e-09,
+        "half_rkhs_norm_squared": 0.007562769638724422
+      },
+      {
+        "evaluations": 9,
+        "total_objective": 8.299760631718913e-08,
+        "physics_loss": 7.369735346417478e-09,
+        "half_rkhs_norm_squared": 0.007562787097077164
+      }
+    ]
+  },
+  "forward": {
+    "design": {
+      "physical_pass": 15,
+      "total": 15,
+      "failures": [],
+      "rmse_si": [
+        1.231388151196423e-07,
+        7.125223733475482e-09,
+        0.0029232496854880905
+      ],
+      "max_absolute_error_si": [
+        2.506049427141463e-07,
+        1.0223048818721811e-08,
+        0.006147862927551095
+      ]
+    },
+    "validation": {
+      "physical_pass": 40,
+      "total": 40,
+      "failures": [],
+      "rmse_si": [
+        1.0971498625836767e-07,
+        7.200918150514737e-09,
+        0.002640869309606299
+      ],
+      "max_absolute_error_si": [
+        2.576598045583281e-07,
+        1.0331329626764746e-08,
+        0.0063295420308489
+      ]
+    }
+  }
+}

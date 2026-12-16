@@ -1,0 +1,8 @@
+{
+  "status": "ok",
+  "lambda": 1e-10,
+  "candidate": 1,
+  "validation_nrmse": 1.2660144223308239e-05,
+  "test_nrmse": 1.304596709056967e-05,
+  "result_directory": "best"
+}

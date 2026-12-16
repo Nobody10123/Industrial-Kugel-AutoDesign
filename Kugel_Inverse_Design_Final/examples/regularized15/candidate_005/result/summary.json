@@ -1,0 +1,315 @@
+{
+  "N": 15,
+  "kernel": "gaussian",
+  "M": 40,
+  "rho": 1.0,
+  "objective_mode": "penalized",
+  "kernel_width_rad": 0.030769230769230767,
+  "score": 99.89206339970211,
+  "joint_nrmse": 0.0010805322928009278,
+  "status": "ok",
+  "equation_cap_preserved": null,
+  "response_scales_si": [
+    2.0241036576114982e-05,
+    1.1387048337045395e-05,
+    0.4697456746200188
+  ],
+  "normalized_rmse": [
+    0.0011468652638479467,
+    0.00022078178459214814,
+    0.001462397202379769
+  ],
+  "grid_points": {
+    "fit": 513,
+    "verification": 2049
+  },
+  "environment": {
+    "python": "3.11.0",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "threadpoolctl": "3.6.0"
+  },
+  "correction_range_um": [
+    -20.635007178379105,
+    18.887061086289116
+  ],
+  "model": {
+    "radius_m": 0.5,
+    "length_m": 0.3,
+    "clearance_m": 0.00029,
+    "phi_rad": 0.6,
+    "viscosity_Pa_s": 0.001,
+    "target_Fx_N": 0.0,
+    "target_Fz_N": 6356.423685916399,
+    "min_gap_fraction": 0.05,
+    "applied_torque_Nm": 0.0
+  },
+  "fit": {
+    "solver": "regularized_gauss_newton",
+    "objective_mode": "penalized",
+    "regularization": 1e-06,
+    "status": "gradient_converged",
+    "converged": true,
+    "initial_equation_loss": 0.0010602387520772276,
+    "final_equation_loss": 1.2598379108895009e-09,
+    "equation_loss_cap": null,
+    "half_rkhs_norm_squared": 0.01014285319282625,
+    "regularization_loss": 1.014285319282625e-08,
+    "total_objective": 1.140269110371575e-08,
+    "rkhs_norm_um": 41.304090681594424,
+    "projected_gradient": 7.401112816277748e-10,
+    "certificate_error": null,
+    "iterations": 33,
+    "equation_evaluations": 37,
+    "elapsed_seconds": 0.029798300005495548,
+    "budget_seconds": 60.0,
+    "gtol": 1e-09,
+    "maxiter": 3000,
+    "blocks": [
+      {
+        "status": "gradient_converged",
+        "iterations": 33,
+        "projected_gradient": 7.401112816277748e-10
+      }
+    ],
+    "objective_history": [
+      {
+        "evaluations": 1,
+        "total_objective": 0.0010602387520772276,
+        "physics_loss": 0.0010602387520772276,
+        "half_rkhs_norm_squared": 0.0
+      },
+      {
+        "evaluations": 2,
+        "total_objective": 6.022846132033669e-06,
+        "physics_loss": 6.014714786274372e-06,
+        "half_rkhs_norm_squared": 0.008131345759296839
+      },
+      {
+        "evaluations": 3,
+        "total_objective": 1.4849621724495658e-08,
+        "physics_loss": 6.642641620837256e-09,
+        "half_rkhs_norm_squared": 0.0082069801036584
+      },
+      {
+        "evaluations": 4,
+        "total_objective": 1.4232837006741201e-08,
+        "physics_loss": 5.869326760554225e-09,
+        "half_rkhs_norm_squared": 0.008363510246186976
+      },
+      {
+        "evaluations": 5,
+        "total_objective": 1.3243434833644539e-08,
+        "physics_loss": 4.739743587929379e-09,
+        "half_rkhs_norm_squared": 0.008503691245715159
+      },
+      {
+        "evaluations": 6,
+        "total_objective": 1.2589837653496336e-08,
+        "physics_loss": 3.897553880390899e-09,
+        "half_rkhs_norm_squared": 0.008692283773105438
+      },
+      {
+        "evaluations": 7,
+        "total_objective": 1.2156545766416628e-08,
+        "physics_loss": 3.2644688816760916e-09,
+        "half_rkhs_norm_squared": 0.008892076884740535
+      },
+      {
+        "evaluations": 8,
+        "total_objective": 1.1893645395593809e-08,
+        "physics_loss": 2.8143700437770744e-09,
+        "half_rkhs_norm_squared": 0.009079275351816735
+      },
+      {
+        "evaluations": 10,
+        "total_objective": 1.180464169928043e-08,
+        "physics_loss": 2.5920128151360988e-09,
+        "half_rkhs_norm_squared": 0.009212628884144331
+      },
+      {
+        "evaluations": 12,
+        "total_objective": 1.1712882277383179e-08,
+        "physics_loss": 2.3761669639697136e-09,
+        "half_rkhs_norm_squared": 0.009336715313413466
+      },
+      {
+        "evaluations": 13,
+        "total_objective": 1.1687474320626089e-08,
+        "physics_loss": 2.1195782524384876e-09,
+        "half_rkhs_norm_squared": 0.009567896068187602
+      },
+      {
+        "evaluations": 14,
+        "total_objective": 1.1506188048860486e-08,
+        "physics_loss": 1.8606240264673797e-09,
+        "half_rkhs_norm_squared": 0.009645564022393107
+      },
+      {
+        "evaluations": 15,
+        "total_objective": 1.1485268754579605e-08,
+        "physics_loss": 1.7205542478144705e-09,
+        "half_rkhs_norm_squared": 0.009764714506765136
+      },
+      {
+        "evaluations": 16,
+        "total_objective": 1.1454636248498296e-08,
+        "physics_loss": 1.6028502639039461e-09,
+        "half_rkhs_norm_squared": 0.00985178598459435
+      },
+      {
+        "evaluations": 17,
+        "total_objective": 1.1443998864199626e-08,
+        "physics_loss": 1.4969845584678625e-09,
+        "half_rkhs_norm_squared": 0.009947014305731763
+      },
+      {
+        "evaluations": 18,
+        "total_objective": 1.1423071221913593e-08,
+        "physics_loss": 1.41634395985683e-09,
+        "half_rkhs_norm_squared": 0.010006727262056763
+      },
+      {
+        "evaluations": 19,
+        "total_objective": 1.1415443832697785e-08,
+        "physics_loss": 1.361630798560351e-09,
+        "half_rkhs_norm_squared": 0.010053813034137436
+      },
+      {
+        "evaluations": 20,
+        "total_objective": 1.1409048752058205e-08,
+        "physics_loss": 1.3236668045284448e-09,
+        "half_rkhs_norm_squared": 0.01008538194752976
+      },
+      {
+        "evaluations": 21,
+        "total_objective": 1.1405618051807955e-08,
+        "physics_loss": 1.2999467396550202e-09,
+        "half_rkhs_norm_squared": 0.010105671312152936
+      },
+      {
+        "evaluations": 22,
+        "total_objective": 1.140413309891211e-08,
+        "physics_loss": 1.2857289751074902e-09,
+        "half_rkhs_norm_squared": 0.01011840412380462
+      },
+      {
+        "evaluations": 23,
+        "total_objective": 1.1403468573251143e-08,
+        "physics_loss": 1.2770790098019534e-09,
+        "half_rkhs_norm_squared": 0.01012638956344919
+      },
+      {
+        "evaluations": 24,
+        "total_objective": 1.1403138312470524e-08,
+        "physics_loss": 1.2716330928776352e-09,
+        "half_rkhs_norm_squared": 0.01013150521959289
+      },
+      {
+        "evaluations": 25,
+        "total_objective": 1.1402959434051968e-08,
+        "physics_loss": 1.2680808822858032e-09,
+        "half_rkhs_norm_squared": 0.010134878551766166
+      },
+      {
+        "evaluations": 26,
+        "total_objective": 1.1402856516744017e-08,
+        "physics_loss": 1.2656900923550336e-09,
+        "half_rkhs_norm_squared": 0.010137166424388984
+      },
+      {
+        "evaluations": 27,
+        "total_objective": 1.1402794779862222e-08,
+        "physics_loss": 1.2640372388279418e-09,
+        "half_rkhs_norm_squared": 0.010138757541034282
+      },
+      {
+        "evaluations": 28,
+        "total_objective": 1.1402756659777866e-08,
+        "physics_loss": 1.262867865525025e-09,
+        "half_rkhs_norm_squared": 0.010139888794252842
+      },
+      {
+        "evaluations": 29,
+        "total_objective": 1.140273264607176e-08,
+        "physics_loss": 1.2620238956550826e-09,
+        "half_rkhs_norm_squared": 0.010140708750416678
+      },
+      {
+        "evaluations": 30,
+        "total_objective": 1.1402717307995378e-08,
+        "physics_loss": 1.2614041653014027e-09,
+        "half_rkhs_norm_squared": 0.010141313142693975
+      },
+      {
+        "evaluations": 31,
+        "total_objective": 1.1402707417517676e-08,
+        "physics_loss": 1.2609422456619084e-09,
+        "half_rkhs_norm_squared": 0.010141765171855768
+      },
+      {
+        "evaluations": 32,
+        "total_objective": 1.14027009979748e-08,
+        "physics_loss": 1.2605934835849155e-09,
+        "half_rkhs_norm_squared": 0.010142107514389886
+      },
+      {
+        "evaluations": 33,
+        "total_objective": 1.1402696812534555e-08,
+        "physics_loss": 1.2603272279514225e-09,
+        "half_rkhs_norm_squared": 0.010142369584583132
+      },
+      {
+        "evaluations": 34,
+        "total_objective": 1.1402694075264353e-08,
+        "physics_loss": 1.260122028742381e-09,
+        "half_rkhs_norm_squared": 0.010142572046521973
+      },
+      {
+        "evaluations": 35,
+        "total_objective": 1.1402692281260133e-08,
+        "physics_loss": 1.259962608916988e-09,
+        "half_rkhs_norm_squared": 0.010142729672343146
+      },
+      {
+        "evaluations": 36,
+        "total_objective": 1.140269110371575e-08,
+        "physics_loss": 1.2598379108895009e-09,
+        "half_rkhs_norm_squared": 0.01014285319282625
+      }
+    ]
+  },
+  "forward": {
+    "design": {
+      "physical_pass": 15,
+      "total": 15,
+      "failures": [],
+      "rmse_si": [
+        2.4157499465091586e-08,
+        2.434238861832652e-09,
+        0.000699733514421774
+      ],
+      "max_absolute_error_si": [
+        4.028632371861333e-08,
+        4.621301275349241e-09,
+        0.0011842177943459653
+      ]
+    },
+    "validation": {
+      "physical_pass": 40,
+      "total": 40,
+      "failures": [],
+      "rmse_si": [
+        2.3213741753422048e-08,
+        2.514052853089935e-09,
+        0.0006869547603943128
+      ],
+      "max_absolute_error_si": [
+        4.004750600610689e-08,
+        4.616001552198404e-09,
+        0.0012396756580481672
+      ]
+    }
+  }
+}

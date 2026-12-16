@@ -1,0 +1,5 @@
+# Direct dependencies in the recorded reference environment (Python 3.11).
+numpy==2.4.6
+scipy==1.17.1
+threadpoolctl==3.6.0
+matplotlib==3.11.2

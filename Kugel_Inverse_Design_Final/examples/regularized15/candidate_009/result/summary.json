@@ -1,0 +1,159 @@
+{
+  "N": 15,
+  "kernel": "gaussian",
+  "M": 40,
+  "rho": 1.0,
+  "objective_mode": "penalized",
+  "kernel_width_rad": 0.030769230769230767,
+  "score": 61.67919062041992,
+  "joint_nrmse": 0.6212923515065281,
+  "status": "ok",
+  "equation_cap_preserved": null,
+  "response_scales_si": [
+    2.0241036576114982e-05,
+    1.1387048337045395e-05,
+    0.4697456746200188
+  ],
+  "normalized_rmse": [
+    0.788440363225312,
+    0.09251009044330548,
+    0.7265096247984902
+  ],
+  "grid_points": {
+    "fit": 513,
+    "verification": 2049
+  },
+  "environment": {
+    "python": "3.11.0",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "threadpoolctl": "3.6.0"
+  },
+  "correction_range_um": [
+    -9.760074496263599,
+    9.75853285801869
+  ],
+  "model": {
+    "radius_m": 0.5,
+    "length_m": 0.3,
+    "clearance_m": 0.00029,
+    "phi_rad": 0.6,
+    "viscosity_Pa_s": 0.001,
+    "target_Fx_N": 0.0,
+    "target_Fz_N": 6356.423685916399,
+    "min_gap_fraction": 0.05,
+    "applied_torque_Nm": 0.0
+  },
+  "fit": {
+    "solver": "regularized_gauss_newton",
+    "objective_mode": "penalized",
+    "regularization": 0.01,
+    "status": "gradient_converged",
+    "converged": true,
+    "initial_equation_loss": 0.0010602387520772276,
+    "final_equation_loss": 1.2702026942428387e-05,
+    "equation_loss_cap": null,
+    "half_rkhs_norm_squared": 0.003798182091272685,
+    "regularization_loss": 3.798182091272685e-05,
+    "total_objective": 5.0683847855155234e-05,
+    "rkhs_norm_um": 25.275565824567916,
+    "projected_gradient": 3.2829867273948143e-10,
+    "certificate_error": null,
+    "iterations": 7,
+    "equation_evaluations": 9,
+    "elapsed_seconds": 0.01291059999493882,
+    "budget_seconds": 60.0,
+    "gtol": 1e-09,
+    "maxiter": 3000,
+    "blocks": [
+      {
+        "status": "gradient_converged",
+        "iterations": 7,
+        "projected_gradient": 3.2829867273948143e-10
+      }
+    ],
+    "objective_history": [
+      {
+        "evaluations": 1,
+        "total_objective": 0.0010602387520772276,
+        "physics_loss": 0.0010602387520772276,
+        "half_rkhs_norm_squared": 0.0
+      },
+      {
+        "evaluations": 2,
+        "total_objective": 5.157836256326178e-05,
+        "physics_loss": 1.4321447067171165e-05,
+        "half_rkhs_norm_squared": 0.0037256915496090615
+      },
+      {
+        "evaluations": 3,
+        "total_objective": 5.0685483340023516e-05,
+        "physics_loss": 1.2817941851030624e-05,
+        "half_rkhs_norm_squared": 0.003786754148899289
+      },
+      {
+        "evaluations": 4,
+        "total_objective": 5.068386714061561e-05,
+        "physics_loss": 1.2704712803887911e-05,
+        "half_rkhs_norm_squared": 0.00379791543367277
+      },
+      {
+        "evaluations": 5,
+        "total_objective": 5.0683848119883835e-05,
+        "physics_loss": 1.270318713081339e-05,
+        "half_rkhs_norm_squared": 0.003798066098907044
+      },
+      {
+        "evaluations": 6,
+        "total_objective": 5.068384785904288e-05,
+        "physics_loss": 1.2702062508354781e-05,
+        "half_rkhs_norm_squared": 0.0037981785350688093
+      },
+      {
+        "evaluations": 7,
+        "total_objective": 5.06838478552164e-05,
+        "physics_loss": 1.2702040664719689e-05,
+        "half_rkhs_norm_squared": 0.0037981807190496713
+      },
+      {
+        "evaluations": 8,
+        "total_objective": 5.0683847855155234e-05,
+        "physics_loss": 1.2702026942428387e-05,
+        "half_rkhs_norm_squared": 0.003798182091272685
+      }
+    ]
+  },
+  "forward": {
+    "design": {
+      "physical_pass": 15,
+      "total": 15,
+      "failures": [],
+      "rmse_si": [
+        1.5958746681102326e-05,
+        1.098086251864582e-06,
+        0.34102149318060904
+      ],
+      "max_absolute_error_si": [
+        1.6135965251368466e-05,
+        1.6679342343893997e-06,
+        0.35283650483796214
+      ]
+    },
+    "validation": {
+      "physical_pass": 40,
+      "total": 40,
+      "failures": [],
+      "rmse_si": [
+        1.595885023012892e-05,
+        1.0534168715423608e-06,
+        0.34127475381890354
+      ],
+      "max_absolute_error_si": [
+        1.6137088418792197e-05,
+        1.6509014700341856e-06,
+        0.3531325194195819
+      ]
+    }
+  }
+}

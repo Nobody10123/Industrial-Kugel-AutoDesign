@@ -1,0 +1,153 @@
+{
+  "N": 15,
+  "kernel": "gaussian",
+  "M": 40,
+  "rho": 1.0,
+  "objective_mode": "penalized",
+  "kernel_width_rad": 0.030769230769230767,
+  "score": 91.17393379205569,
+  "joint_nrmse": 0.09680470986449156,
+  "status": "ok",
+  "equation_cap_preserved": null,
+  "response_scales_si": [
+    2.0241036576114982e-05,
+    1.1387048337045395e-05,
+    0.4697456746200188
+  ],
+  "normalized_rmse": [
+    0.12359819200817121,
+    0.016545958600202422,
+    0.11208556437899041
+  ],
+  "grid_points": {
+    "fit": 513,
+    "verification": 2049
+  },
+  "environment": {
+    "python": "3.11.0",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "threadpoolctl": "3.6.0"
+  },
+  "correction_range_um": [
+    -13.470360874056537,
+    11.749745569424388
+  ],
+  "model": {
+    "radius_m": 0.5,
+    "length_m": 0.3,
+    "clearance_m": 0.00029,
+    "phi_rad": 0.6,
+    "viscosity_Pa_s": 0.001,
+    "target_Fx_N": 0.0,
+    "target_Fz_N": 6356.423685916399,
+    "min_gap_fraction": 0.05,
+    "applied_torque_Nm": 0.0
+  },
+  "fit": {
+    "solver": "regularized_gauss_newton",
+    "objective_mode": "penalized",
+    "regularization": 0.001,
+    "status": "gradient_converged",
+    "converged": true,
+    "initial_equation_loss": 0.0010602387520772276,
+    "final_equation_loss": 3.1475300972916005e-07,
+    "equation_loss_cap": null,
+    "half_rkhs_norm_squared": 0.006457185834966788,
+    "regularization_loss": 6.457185834966788e-06,
+    "total_objective": 6.771938844695948e-06,
+    "rkhs_norm_um": 32.95601094552273,
+    "projected_gradient": 9.56242047708377e-10,
+    "certificate_error": null,
+    "iterations": 6,
+    "equation_evaluations": 8,
+    "elapsed_seconds": 0.011923299985937774,
+    "budget_seconds": 60.0,
+    "gtol": 1e-09,
+    "maxiter": 3000,
+    "blocks": [
+      {
+        "status": "gradient_converged",
+        "iterations": 6,
+        "projected_gradient": 9.56242047708377e-10
+      }
+    ],
+    "objective_history": [
+      {
+        "evaluations": 1,
+        "total_objective": 0.0010602387520772276,
+        "physics_loss": 0.0010602387520772276,
+        "half_rkhs_norm_squared": 0.0
+      },
+      {
+        "evaluations": 2,
+        "total_objective": 1.2175693157074959e-05,
+        "physics_loss": 5.831873786329487e-06,
+        "half_rkhs_norm_squared": 0.006343819370745472
+      },
+      {
+        "evaluations": 3,
+        "total_objective": 6.772588175851943e-06,
+        "physics_loss": 3.1772394258914553e-07,
+        "half_rkhs_norm_squared": 0.006454864233262797
+      },
+      {
+        "evaluations": 4,
+        "total_objective": 6.771945309230991e-06,
+        "physics_loss": 3.1504485061760355e-07,
+        "half_rkhs_norm_squared": 0.0064569004586133875
+      },
+      {
+        "evaluations": 5,
+        "total_objective": 6.771938955400589e-06,
+        "physics_loss": 3.148014862887347e-07,
+        "half_rkhs_norm_squared": 0.006457137469111854
+      },
+      {
+        "evaluations": 6,
+        "total_objective": 6.771938846825597e-06,
+        "physics_loss": 3.147569824598645e-07,
+        "half_rkhs_norm_squared": 0.006457181864365733
+      },
+      {
+        "evaluations": 7,
+        "total_objective": 6.771938844695948e-06,
+        "physics_loss": 3.1475300972916005e-07,
+        "half_rkhs_norm_squared": 0.006457185834966788
+      }
+    ]
+  },
+  "forward": {
+    "design": {
+      "physical_pass": 15,
+      "total": 15,
+      "failures": [],
+      "rmse_si": [
+        2.509690017615042e-06,
+        1.921673600979098e-07,
+        0.05280861893906536
+      ],
+      "max_absolute_error_si": [
+        2.681224862402939e-06,
+        2.3420762399552252e-07,
+        0.05753702272718231
+      ]
+    },
+    "validation": {
+      "physical_pass": 40,
+      "total": 40,
+      "failures": [],
+      "rmse_si": [
+        2.5017555251790757e-06,
+        1.8840963036325695e-07,
+        0.0526517090543744
+      ],
+      "max_absolute_error_si": [
+        2.691341793876071e-06,
+        2.327464773179256e-07,
+        0.057461518673024514
+      ]
+    }
+  }
+}

@@ -1,0 +1,471 @@
+{
+  "N": 15,
+  "kernel": "gaussian",
+  "M": 40,
+  "rho": 1.0,
+  "objective_mode": "penalized",
+  "kernel_width_rad": 0.030769230769230767,
+  "score": 99.98373392523492,
+  "joint_nrmse": 0.00016268721047408435,
+  "status": "ok",
+  "equation_cap_preserved": null,
+  "response_scales_si": [
+    2.0241036576114982e-05,
+    1.1387048337045395e-05,
+    0.4697456746200188
+  ],
+  "normalized_rmse": [
+    0.00018354085652637995,
+    3.5075366585888244e-05,
+    0.0002109119674175589
+  ],
+  "grid_points": {
+    "fit": 513,
+    "verification": 2049
+  },
+  "environment": {
+    "python": "3.11.0",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "threadpoolctl": "3.6.0"
+  },
+  "correction_range_um": [
+    -22.900592058790217,
+    20.02208533034777
+  ],
+  "model": {
+    "radius_m": 0.5,
+    "length_m": 0.3,
+    "clearance_m": 0.00029,
+    "phi_rad": 0.6,
+    "viscosity_Pa_s": 0.001,
+    "target_Fx_N": 0.0,
+    "target_Fz_N": 6356.423685916399,
+    "min_gap_fraction": 0.05,
+    "applied_torque_Nm": 0.0
+  },
+  "fit": {
+    "solver": "regularized_gauss_newton",
+    "objective_mode": "penalized",
+    "regularization": 1e-07,
+    "status": "gradient_converged",
+    "converged": true,
+    "initial_equation_loss": 0.0010602387520772276,
+    "final_equation_loss": 1.8879809824834198e-11,
+    "equation_loss_cap": null,
+    "half_rkhs_norm_squared": 0.01246325798980538,
+    "regularization_loss": 1.246325798980538e-09,
+    "total_objective": 1.2652056088053722e-09,
+    "rkhs_norm_um": 45.78558718510952,
+    "projected_gradient": 7.1312967964217e-10,
+    "certificate_error": null,
+    "iterations": 59,
+    "equation_evaluations": 83,
+    "elapsed_seconds": 0.046794100024271756,
+    "budget_seconds": 60.0,
+    "gtol": 1e-09,
+    "maxiter": 3000,
+    "blocks": [
+      {
+        "status": "gradient_converged",
+        "iterations": 59,
+        "projected_gradient": 7.1312967964217e-10
+      }
+    ],
+    "objective_history": [
+      {
+        "evaluations": 1,
+        "total_objective": 0.0010602387520772276,
+        "physics_loss": 0.0010602387520772276,
+        "half_rkhs_norm_squared": 0.0
+      },
+      {
+        "evaluations": 2,
+        "total_objective": 5.9925543339928745e-06,
+        "physics_loss": 5.99173737804215e-06,
+        "half_rkhs_norm_squared": 0.008169559507247426
+      },
+      {
+        "evaluations": 3,
+        "total_objective": 8.926650069086625e-09,
+        "physics_loss": 8.091591692334738e-09,
+        "half_rkhs_norm_squared": 0.008350583767518864
+      },
+      {
+        "evaluations": 5,
+        "total_objective": 5.99767990173001e-09,
+        "physics_loss": 5.139648845326849e-09,
+        "half_rkhs_norm_squared": 0.008580310564031612
+      },
+      {
+        "evaluations": 7,
+        "total_objective": 5.68961056134317e-09,
+        "physics_loss": 4.8043554278151545e-09,
+        "half_rkhs_norm_squared": 0.008852551335280155
+      },
+      {
+        "evaluations": 10,
+        "total_objective": 5.3732432680644965e-09,
+        "physics_loss": 4.473142687724019e-09,
+        "half_rkhs_norm_squared": 0.009001005803404771
+      },
+      {
+        "evaluations": 13,
+        "total_objective": 5.086919398830547e-09,
+        "physics_loss": 4.170575702700979e-09,
+        "half_rkhs_norm_squared": 0.009163436961295682
+      },
+      {
+        "evaluations": 16,
+        "total_objective": 4.814292504130784e-09,
+        "physics_loss": 3.88046615397819e-09,
+        "half_rkhs_norm_squared": 0.009338263501525949
+      },
+      {
+        "evaluations": 19,
+        "total_objective": 4.547004651824233e-09,
+        "physics_loss": 3.5946883068789436e-09,
+        "half_rkhs_norm_squared": 0.009523163449452893
+      },
+      {
+        "evaluations": 22,
+        "total_objective": 4.282144063351572e-09,
+        "physics_loss": 3.310621108068032e-09,
+        "half_rkhs_norm_squared": 0.009715229552835405
+      },
+      {
+        "evaluations": 25,
+        "total_objective": 4.020507126636466e-09,
+        "physics_loss": 3.0293883812671347e-09,
+        "half_rkhs_norm_squared": 0.009911187453693314
+      },
+      {
+        "evaluations": 27,
+        "total_objective": 4.019461912665312e-09,
+        "physics_loss": 2.987362907136856e-09,
+        "half_rkhs_norm_squared": 0.010320990055284559
+      },
+      {
+        "evaluations": 28,
+        "total_objective": 2.8898557726420957e-09,
+        "physics_loss": 1.8300815385944158e-09,
+        "half_rkhs_norm_squared": 0.010597742340476798
+      },
+      {
+        "evaluations": 30,
+        "total_objective": 2.7505390293599726e-09,
+        "physics_loss": 1.6608867070689803e-09,
+        "half_rkhs_norm_squared": 0.010896523222909923
+      },
+      {
+        "evaluations": 32,
+        "total_objective": 2.577592557815844e-09,
+        "physics_loss": 1.4612935099369973e-09,
+        "half_rkhs_norm_squared": 0.011162990478788467
+      },
+      {
+        "evaluations": 33,
+        "total_objective": 2.539611438641101e-09,
+        "physics_loss": 1.3759437030951742e-09,
+        "half_rkhs_norm_squared": 0.011636677355459268
+      },
+      {
+        "evaluations": 34,
+        "total_objective": 2.0772579333343688e-09,
+        "physics_loss": 9.021130243707355e-10,
+        "half_rkhs_norm_squared": 0.011751449089636334
+      },
+      {
+        "evaluations": 35,
+        "total_objective": 1.9828113408638697e-09,
+        "physics_loss": 7.864044007682541e-10,
+        "half_rkhs_norm_squared": 0.011964069400956154
+      },
+      {
+        "evaluations": 36,
+        "total_objective": 1.864486702597222e-09,
+        "physics_loss": 6.552236051523503e-10,
+        "half_rkhs_norm_squared": 0.012092630974448716
+      },
+      {
+        "evaluations": 38,
+        "total_objective": 1.7867316353109885e-09,
+        "physics_loss": 5.75067916727042e-10,
+        "half_rkhs_norm_squared": 0.012116637185839467
+      },
+      {
+        "evaluations": 39,
+        "total_objective": 1.7702037549500387e-09,
+        "physics_loss": 5.537451622001503e-10,
+        "half_rkhs_norm_squared": 0.012164585927498885
+      },
+      {
+        "evaluations": 40,
+        "total_objective": 1.5540024960767493e-09,
+        "physics_loss": 3.3537819864087063e-10,
+        "half_rkhs_norm_squared": 0.012186242974358788
+      },
+      {
+        "evaluations": 41,
+        "total_objective": 1.4963634798315298e-09,
+        "physics_loss": 2.7567246503320066e-10,
+        "half_rkhs_norm_squared": 0.012206910147983292
+      },
+      {
+        "evaluations": 42,
+        "total_objective": 1.4246955129753078e-09,
+        "physics_loss": 2.006386954001059e-10,
+        "half_rkhs_norm_squared": 0.012240568175752019
+      },
+      {
+        "evaluations": 44,
+        "total_objective": 1.3888436652582708e-09,
+        "physics_loss": 1.6096419186373153e-10,
+        "half_rkhs_norm_squared": 0.012278794733945393
+      },
+      {
+        "evaluations": 45,
+        "total_objective": 1.3752802217942252e-09,
+        "physics_loss": 1.3639479093445637e-10,
+        "half_rkhs_norm_squared": 0.012388854308597689
+      },
+      {
+        "evaluations": 46,
+        "total_objective": 1.3050169213627207e-09,
+        "physics_loss": 6.258034835370477e-11,
+        "half_rkhs_norm_squared": 0.01242436573009016
+      },
+      {
+        "evaluations": 47,
+        "total_objective": 1.2958254746060133e-09,
+        "physics_loss": 4.7682620303625514e-11,
+        "half_rkhs_norm_squared": 0.012481428543023877
+      },
+      {
+        "evaluations": 49,
+        "total_objective": 1.2907361738867727e-09,
+        "physics_loss": 4.0408656943361806e-11,
+        "half_rkhs_norm_squared": 0.01250327516943411
+      },
+      {
+        "evaluations": 50,
+        "total_objective": 1.2894901179341383e-09,
+        "physics_loss": 3.6199673944580477e-11,
+        "half_rkhs_norm_squared": 0.01253290443989558
+      },
+      {
+        "evaluations": 51,
+        "total_objective": 1.2790517304974324e-09,
+        "physics_loss": 2.5433223189501022e-11,
+        "half_rkhs_norm_squared": 0.012536185073079315
+      },
+      {
+        "evaluations": 52,
+        "total_objective": 1.2773712823901469e-09,
+        "physics_loss": 2.386673442509339e-11,
+        "half_rkhs_norm_squared": 0.012535045479650536
+      },
+      {
+        "evaluations": 54,
+        "total_objective": 1.2759151846913816e-09,
+        "physics_loss": 2.3191593852308842e-11,
+        "half_rkhs_norm_squared": 0.012527235908390728
+      },
+      {
+        "evaluations": 55,
+        "total_objective": 1.275646932639784e-09,
+        "physics_loss": 2.402837866934318e-11,
+        "half_rkhs_norm_squared": 0.01251618553970441
+      },
+      {
+        "evaluations": 56,
+        "total_objective": 1.2719543719179853e-09,
+        "physics_loss": 2.0676264567606475e-11,
+        "half_rkhs_norm_squared": 0.012512781073503789
+      },
+      {
+        "evaluations": 57,
+        "total_objective": 1.271219526584793e-09,
+        "physics_loss": 2.0621263368984302e-11,
+        "half_rkhs_norm_squared": 0.012505982632158087
+      },
+      {
+        "evaluations": 58,
+        "total_objective": 1.270178423607845e-09,
+        "physics_loss": 2.018028149556018e-11,
+        "half_rkhs_norm_squared": 0.01249998142112285
+      },
+      {
+        "evaluations": 60,
+        "total_objective": 1.2696041159301882e-09,
+        "physics_loss": 2.0170418142410793e-11,
+        "half_rkhs_norm_squared": 0.012494336977877775
+      },
+      {
+        "evaluations": 61,
+        "total_objective": 1.2695246520071895e-09,
+        "physics_loss": 2.092043745679151e-11,
+        "half_rkhs_norm_squared": 0.012486042145503981
+      },
+      {
+        "evaluations": 62,
+        "total_objective": 1.2678848179763392e-09,
+        "physics_loss": 1.9570925111838387e-11,
+        "half_rkhs_norm_squared": 0.012483138928645008
+      },
+      {
+        "evaluations": 63,
+        "total_objective": 1.267547342802885e-09,
+        "physics_loss": 1.966055974624133e-11,
+        "half_rkhs_norm_squared": 0.012478867830566436
+      },
+      {
+        "evaluations": 64,
+        "total_objective": 1.2670394916707758e-09,
+        "physics_loss": 1.950030280981616e-11,
+        "half_rkhs_norm_squared": 0.012475391888609596
+      },
+      {
+        "evaluations": 65,
+        "total_objective": 1.2669974258229697e-09,
+        "physics_loss": 1.9892290888666174e-11,
+        "half_rkhs_norm_squared": 0.012471051349343037
+      },
+      {
+        "evaluations": 66,
+        "total_objective": 1.2662044861010128e-09,
+        "physics_loss": 1.9280641177346068e-11,
+        "half_rkhs_norm_squared": 0.012469238449236668
+      },
+      {
+        "evaluations": 67,
+        "total_objective": 1.2660325391646633e-09,
+        "physics_loss": 1.9291826383129496e-11,
+        "half_rkhs_norm_squared": 0.01246740712781534
+      },
+      {
+        "evaluations": 68,
+        "total_objective": 1.2657982323302725e-09,
+        "physics_loss": 1.9197230619740432e-11,
+        "half_rkhs_norm_squared": 0.012466010017105322
+      },
+      {
+        "evaluations": 69,
+        "total_objective": 1.2656529914397033e-09,
+        "physics_loss": 1.9185647855150473e-11,
+        "half_rkhs_norm_squared": 0.012464673435845529
+      },
+      {
+        "evaluations": 70,
+        "total_objective": 1.2654554338560079e-09,
+        "physics_loss": 1.9071207858000933e-11,
+        "half_rkhs_norm_squared": 0.01246384225998007
+      },
+      {
+        "evaluations": 71,
+        "total_objective": 1.2653505399823456e-09,
+        "physics_loss": 1.9016810589350525e-11,
+        "half_rkhs_norm_squared": 0.012463337293929951
+      },
+      {
+        "evaluations": 72,
+        "total_objective": 1.265273182682353e-09,
+        "physics_loss": 1.8964004579978575e-11,
+        "half_rkhs_norm_squared": 0.012463091781023745
+      },
+      {
+        "evaluations": 73,
+        "total_objective": 1.2652359366376719e-09,
+        "physics_loss": 1.8933346394482417e-11,
+        "half_rkhs_norm_squared": 0.012463025902431896
+      },
+      {
+        "evaluations": 74,
+        "total_objective": 1.2652203821170184e-09,
+        "physics_loss": 1.8917094522613222e-11,
+        "half_rkhs_norm_squared": 0.012463032875944052
+      },
+      {
+        "evaluations": 75,
+        "total_objective": 1.2652133375345669e-09,
+        "physics_loss": 1.8906722168600945e-11,
+        "half_rkhs_norm_squared": 0.01246306615365966
+      },
+      {
+        "evaluations": 76,
+        "total_objective": 1.2652098272796723e-09,
+        "physics_loss": 1.889912897031205e-11,
+        "half_rkhs_norm_squared": 0.012463106983093603
+      },
+      {
+        "evaluations": 77,
+        "total_objective": 1.2652079541607294e-09,
+        "physics_loss": 1.889336993762632e-11,
+        "half_rkhs_norm_squared": 0.012463145842231032
+      },
+      {
+        "evaluations": 78,
+        "total_objective": 1.265206907519184e-09,
+        "physics_loss": 1.8888990969725834e-11,
+        "half_rkhs_norm_squared": 0.01246317916549458
+      },
+      {
+        "evaluations": 79,
+        "total_objective": 1.2652063043413982e-09,
+        "physics_loss": 1.8885669579396243e-11,
+        "half_rkhs_norm_squared": 0.012463206347620019
+      },
+      {
+        "evaluations": 80,
+        "total_objective": 1.2652059492542507e-09,
+        "physics_loss": 1.8883154783642073e-11,
+        "half_rkhs_norm_squared": 0.012463227944706086
+      },
+      {
+        "evaluations": 81,
+        "total_objective": 1.265205737037042e-09,
+        "physics_loss": 1.8881251444216783e-11,
+        "half_rkhs_norm_squared": 0.012463244855928252
+      },
+      {
+        "evaluations": 82,
+        "total_objective": 1.2652056088053722e-09,
+        "physics_loss": 1.8879809824834198e-11,
+        "half_rkhs_norm_squared": 0.01246325798980538
+      }
+    ]
+  },
+  "forward": {
+    "design": {
+      "physical_pass": 15,
+      "total": 15,
+      "failures": [],
+      "rmse_si": [
+        4.2298998587130855e-09,
+        4.885307271658611e-10,
+        0.0001087380398228344
+      ],
+      "max_absolute_error_si": [
+        1.0250205950677836e-08,
+        1.0775518169906645e-09,
+        0.0002217159080526443
+      ]
+    },
+    "validation": {
+      "physical_pass": 40,
+      "total": 40,
+      "failures": [],
+      "rmse_si": [
+        3.7150571901619288e-09,
+        3.9940489475309633e-10,
+        9.907498441999663e-05
+      ],
+      "max_absolute_error_si": [
+        9.995374343069795e-09,
+        9.864464255407066e-10,
+        0.00021662880259626371
+      ]
+    }
+  }
+}

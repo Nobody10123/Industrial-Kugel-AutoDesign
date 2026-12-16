@@ -1,0 +1,9 @@
+{
+  "seconds": 0.01059210003586486,
+  "regularization": 1e-05,
+  "evaluations": 10,
+  "iterations": 8,
+  "total_objective": 8.299760631718913e-08,
+  "physics_loss": 7.369735346417478e-09,
+  "half_rkhs_norm_squared": 0.007562787097077164
+}
